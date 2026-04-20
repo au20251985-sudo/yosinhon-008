@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #fbc02d;
+  --color-brand-dark: #0a0e14;
+  --color-brand-accent: rgba(255, 255, 255, 0.05);
+  --color-brand-blue: #007aff;
+  --color-text-dim: #94a3b8;
+  --font-display: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-brand-dark)] text-white font-display overflow-hidden;
+  }
+}
+
+.card-brutalist {
+  @apply bg-[var(--color-brand-accent)] border border-white/5 rounded-2xl p-4 transition-all;
+}
+
+.btn-primary {
+  @apply bg-brand-primary text-black font-extrabold px-6 py-3 rounded-full uppercase tracking-tight hover:brightness-110 transition-all active:scale-95 disabled:opacity-50 shadow-[0_0_20px_rgba(251,192,45,0.2)];
+}
+
+.gradient-mesh {
+  background: radial-gradient(circle at 10% 20%, rgba(0, 122, 255, 0.08) 0%, transparent 50%),
+              radial-gradient(circle at 90% 80%, rgba(251, 192, 45, 0.08) 0%, transparent 50%);
+}
+
+.lineup-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  height: min(600px, 70vh);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.football-field {
+  background-image: linear-gradient(0deg, rgba(255,255,255,0.01) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,0.01) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.mask-fade-top {
+  mask-image: linear-gradient(to top, black 80%, transparent 100%);
+}
+
